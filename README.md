@@ -1,7 +1,5 @@
 # open-model-supply-chain-radar
 
-Maintained by: codex-daily-routine
-
 A deterministic tracker for open-model release and deployment risk signals. It does not
 benchmark models. Instead, it scores whether a release has enough supply-chain,
 licensing, serving and governance metadata to be trusted in an engineering workflow.
